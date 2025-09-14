@@ -1,4 +1,4 @@
-📖 RAG Application with Google Gemini & FAISS
+# 📖 RAG Application with Google Gemini & FAISS
 
 This project demonstrates a Retrieval-Augmented Generation (RAG) pipeline using LangChain, Google Gemini models, and FAISS for vector search.
 
@@ -12,7 +12,7 @@ Store and retrieve vectors using FAISS 🗂️
 
 Answer user queries using Google Gemini (gemini-1.5-flash / gemini-1.5-pro) 🤖
 
-⚡ Features
+# ⚡ Features
 
 ✅ Pure Google AI integration (no Hugging Face, no PyTorch)
 
@@ -22,7 +22,7 @@ Answer user queries using Google Gemini (gemini-1.5-flash / gemini-1.5-pro) 🤖
 
 ✅ Easily extendable for PDFs, text files, or web data
 
-🛠️ Installation
+# 🛠️ Installation
 
 Clone the repo and set up a Python environment:
 
@@ -45,7 +45,7 @@ langchain-community
 faiss-cpu
 python-dotenv
 
-🔑 Setup API Key
+# 🔑 Setup API Key
 
 Go to Google AI Studio
 .
@@ -56,26 +56,26 @@ Create a .env file in your project root:
 
 GOOGLE_API_KEY=your_api_key_here
 
-🚀 Usage
+# 🚀 Usage
 
 Run the RAG app:
 
 python app.py
 
 
-Example interaction:
+# Example interaction:
 
 Q: What is RAG in LangChain?
 A: RAG (Retrieval-Augmented Generation) combines external knowledge with LLMs by retrieving relevant context and passing it to the model.
 
-📂 Project Structure
+# 📂 Project Structure
 rag-gemini/
 │-- app.py              # Main RAG application
 │-- requirements.txt    # Dependencies
 │-- .env                # Google API Key
 │-- README.md           # Project documentation
 
-🔮 Roadmap
+# 🔮 Roadmap
 
  Add PDF ingestion with PyPDFLoader
 
@@ -83,6 +83,6 @@ rag-gemini/
 
  Build a simple Streamlit UI for chat
 
-🤝 Contributing
+# 🤝 Contributing
 
 Contributions are welcome! Feel free to fork this repo, open issues, or submit pull requests.
