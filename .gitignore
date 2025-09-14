@@ -1,0 +1,40 @@
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environment
+venv/
+.env/
+
+# Environment & credentials
+.env
+*.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# FAISS index files (can be regenerated)
+*.faiss
+*.pkl
+
+# Logs
+*.log
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
