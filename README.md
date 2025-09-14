@@ -26,8 +26,8 @@ Answer user queries using Google Gemini (gemini-1.5-flash / gemini-1.5-pro) 🤖
 
 Clone the repo and set up a Python environment:
 
-git clone https://github.com/your-username/rag-gemini.git
-cd rag-gemini
+git clone https://github.com/Arslanj9/RAG_using_Langchain/tree/main
+cd RAG_using_Langchain
 
 # Create virtual environment
 python -m venv venv
